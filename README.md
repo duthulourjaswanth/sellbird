@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) (formerly Harvey), kept for sales and marketing outreach. Sellbird is an open-source outreach platform that runs on your own machine and thinks through your Claude Pro/Max or ChatGPT plan, so there's no AI API bill. It finds businesses that match your customer (free from OpenStreetMap, or from a paid source), reads their websites for buying signals, finds the person who decides, verifies their email, writes each one a personal cold-email sequence, sends from your Gmail, Microsoft 365 or SMTP mailbox, and handles replies. By default nothing is sent until you approve it, and it works from a dashboard or from inside Claude Code. It needs Python 3.11+, a warmed-up sending mailbox (ideally on a separate domain) and an email-verifier key such as Reoon. To set it up, clone it, open `claude` in the folder and say "set up Sellbird for me". Check the cold-email and data-protection rules for the countries you send to (for example UAE PDPL, GDPR or CAN-SPAM) before running campaigns.
+
+---
+
 <p align="center">
   <a href="https://sellbird.ai">
     <picture>
